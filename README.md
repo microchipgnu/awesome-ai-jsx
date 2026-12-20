@@ -9,6 +9,7 @@
 ## Utilities
 - [FreakDev/ai-jsx-agents](https://github.com/FreakDev/ai-jsx-agents)
 - [FreakDev/ai-jsx-model-providers](https://github.com/FreakDev/ai-jsx-model-providers)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Frameworks
 
